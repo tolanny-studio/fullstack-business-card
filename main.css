@@ -1,0 +1,42 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+  padding: 50px;
+  /* margin: 0 auto;
+  width: 100%;
+  display: block; */
+}
+
+.card{
+  display: flex;
+  border-bottom: 8px solid rgb(30, 30, 100);
+  width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  gap:40px;
+  box-shadow: 1px 1px 12px #9a9ca3;
+  justify-content: center;
+}
+
+img{
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border: 8px solid rgb(233, 154, 63);
+  border-radius: 50%;
+}
+
+.profile{
+  text-align: center;
+  line-height: 1.5;
+  align-self: center;
+}
+
+h2,p{
+  margin-bottom: 20px;
+}
